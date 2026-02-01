@@ -1,7 +1,7 @@
 import portfoliocss from './portfolio.module.css';
 import image from "../../assets/avataaars.svg";
 
-export default function portfolio() {
+export default function Portfolio() {
   return (
       <div className="container-fluid">
   <div className="row">

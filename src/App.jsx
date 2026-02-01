@@ -6,6 +6,7 @@ import Layout from "./components/outlet/Layout.jsx";
 
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router-dom";
+
 import Home from "./components/Home/Home.jsx";
 
 import About from "./components/About/About.jsx";
