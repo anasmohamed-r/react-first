@@ -6,13 +6,13 @@ import Layout from "./components/outlet/Layout.jsx";
 
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router-dom";
-import Home from "./components/home/home.jsx";
+import Home from "./components/Home/Home.jsx";
 
 import About from "./components/About/About.jsx";
 
 import Portfolio from "./components/portfolio/portfolio.jsx";
 
-import Contact from "./components/contact/contact.jsx";
+import Contact from "./components/Contact/Contact.jsx";
 
 
 

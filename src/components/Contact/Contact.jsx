@@ -39,7 +39,7 @@ export default function contact() {
     <input type="password" className="form-control border-0 border-bottom" placeholder='Password' id="exampleInputPassword1" />
   </div>
  
-  <button type="submit" className={`btn ${contactcss.mybtn} mb-5 mt-2`}>send message</button>
+  <button type="submit" className={` ${contactcss.mybtn} mb-5 mt-2`}>send message</button>
 </form>
     </div>
 

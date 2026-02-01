@@ -23,5 +23,8 @@
 .mybtn{
     background-color: #1ABC9C;
     color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 20px;
 }
 
