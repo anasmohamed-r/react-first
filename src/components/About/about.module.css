@@ -1,0 +1,21 @@
+.divider{
+    width: 100px;
+    height: 4px;
+    background-color: white;
+    margin: 20px auto;
+    position: absolute;
+    left: 640px;
+     top: 320px;
+}
+
+
+.dividerleft{
+    width: 100px;
+    height: 4px;
+    background-color: white;
+    margin: 20px auto;
+    position: absolute;
+    left: 780px;
+    top: 320px;
+    
+}

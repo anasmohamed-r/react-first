@@ -1,0 +1,27 @@
+.divider{
+    width: 100px;
+    height: 4px;
+    background-color: black;
+    margin: 20px auto;
+    position: absolute;
+    left: 640px;
+     top: 98px;
+}
+
+
+.dividerleft{
+    width: 100px;
+    height: 4px;
+    background-color: black;
+    margin: 20px auto;
+    position: absolute;
+    left: 780px;
+    top: 98px;
+    
+}
+
+.mybtn{
+    background-color: #1ABC9C;
+    color: white;
+}
+
